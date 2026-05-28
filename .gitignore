@@ -1,0 +1,13 @@
+# Logs
+app.log
+
+# Temp directory
+temp/
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
