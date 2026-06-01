@@ -1,1 +1,2 @@
-These are my local notes.
+These are merged notes from local and GitHub.
+
